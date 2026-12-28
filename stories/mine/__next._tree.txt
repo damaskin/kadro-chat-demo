@@ -1,0 +1,9 @@
+:HL["/kadro-chat-demo/_next/static/chunks/2odgr8xqz4zfx.css","style"]
+:HL["/kadro-chat-demo/_next/static/media/4ed3c4b57b262142-s.p.1ocrqrfl1edx9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kadro-chat-demo/_next/static/media/651df538cfcab999-s.p.3dhbch4o6h0a_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kadro-chat-demo/_next/static/media/6aa2ef4975504e04-s.p.3ud7qwv93jsc9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kadro-chat-demo/_next/static/media/cdc8716c3a6484b7-s.p.1no17ibf4xzoy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"mine","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"stories","h":64,"c":"$Q2"}]]
+0:{"b":"_vZiaL5q-O99Pg0yDRqZ5","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
